@@ -73,7 +73,7 @@ export default function DisplayControls() {
 
   return (
     <>
-      <button
+      {/* <button
         type="button"
         role="switch"
         className="switch"
@@ -82,7 +82,7 @@ export default function DisplayControls() {
         aria-checked={motion}
         aria-label="Gangster Mode"
         title={motion ? "Gangster Mode Off !!!!!" : "Gangster Mode On !!!!!"}
-      >
+      > */}
         <span className="switch-thumb" aria-hidden="true" />
       </button>
       <button
